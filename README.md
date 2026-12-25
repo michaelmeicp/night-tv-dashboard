@@ -35,3 +35,6 @@ node --test tests/refresh-state.test.cjs
 天氣來源：[澳門氣象局 XML](https://xml.smg.gov.mo/)、[政府開放資料目錄](https://data.gov.mo/Detail?id=070f7d9b-f734-4269-841c-0859912a5b15)。價格與歷史來源連結保存在每列 `source_url`，可從頁面資料來源檢視器查看。
 
 本機預覽：`python3 -m http.server 8765 --bind 127.0.0.1`，然後開啟 `http://127.0.0.1:8765/`。
+
+### 可讀性更新
+保留原睡眠亮度預設值和既有 reviewed snapshot；提高低亮度時的時鐘、資料時間及新聞辨識度，過期或更新失敗以不刺眼的暖色辨識。窄幅直向平板改用捲動式排版。僅更新介面，不重新擷取、改寫任何市場、新聞或天氣資料。

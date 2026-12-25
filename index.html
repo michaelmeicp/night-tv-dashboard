@@ -94,7 +94,7 @@ html,body,#root,.dashboard-root{background:#020304!important}
 .sleep-desk .nd-ticker-window:has(.nd-paused){overflow-x:auto;scrollbar-width:thin;scrollbar-color:#243728 #080b0d}
 .sleep-desk .nd-footer{font-size:.52em;color:#3c5140;display:flex;justify-content:space-between;gap:1em}
 @media(max-width:1100px) and (min-width:801px){.sleep-desk{font-size:14px}.sleep-desk .nd-top{grid-template-columns:1fr 1fr .9fr .7fr;gap:14px}.sleep-desk .nd-clock{font-size:66px}.nd-market-grid{grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:repeat(5,minmax(0,1fr))}.nd-price{font-size:22px}}
-@media(max-width:800px){html,body,#root,.dashboard-root{height:auto!important;min-height:100dvh;overflow:visible!important}.dashboard-root>main.page{overflow:visible!important}.sleep-desk{height:auto;display:block;overflow:visible;font-size:17px;padding:24px 18px}.sleep-desk .nd-top{grid-template-columns:1fr 1fr;gap:22px;margin-bottom:24px}.sleep-desk .nd-clock{font-size:64px}.sleep-desk .nd-weather-panel{padding-left:14px}.sleep-desk .nd-calendar-panel{font-size:15px}.sleep-desk .nd-body{grid-template-columns:1fr;gap:18px}.nd-market-grid{grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:none}.nd-stock-grid{grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:none}.nd-price-tile{min-height:125px;padding:10px 0}.nd-price{font-size:25px}.nd-price-head{font-size:.83em}.nd-price-detail{font-size:.64em!important}.sleep-desk .nd-news-panel{margin-top:24px;min-height:240px}.sleep-desk .nd-ticker-track>span{width:70vw}.sleep-desk .nd-ticker a{font-size:1.15em}.sleep-desk .nd-ticker small{font-size:.7em}.sleep-desk .nd-ticker p{font-size:.8em}.sleep-desk .nd-footer{margin-top:20px;font-size:10px;line-height:1.6}}
+@media(max-width:800px),(max-width:1100px) and (max-aspect-ratio:4/3){html,body,#root,.dashboard-root{height:auto!important;min-height:100dvh;overflow:visible!important}.dashboard-root>main.page{overflow:visible!important}.sleep-desk{height:auto;display:block;overflow:visible;font-size:17px;padding:24px 18px}.sleep-desk .nd-top{grid-template-columns:1fr 1fr;gap:22px;margin-bottom:24px}.sleep-desk .nd-clock{font-size:64px}.sleep-desk .nd-weather-panel{padding-left:14px}.sleep-desk .nd-calendar-panel{font-size:15px}.sleep-desk .nd-body{grid-template-columns:1fr;gap:18px}.nd-market-grid{grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:none}.nd-stock-grid{grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:none}.nd-price-tile{min-height:125px;padding:10px 0}.nd-price{font-size:25px}.nd-price-head{font-size:.83em}.nd-price-detail{font-size:.64em!important}.sleep-desk .nd-news-panel{margin-top:24px;min-height:240px}.sleep-desk .nd-ticker-track>span{width:70vw}.sleep-desk .nd-ticker a{font-size:1.15em}.sleep-desk .nd-ticker small{font-size:.7em}.sleep-desk .nd-ticker p{font-size:.8em}.sleep-desk .nd-footer{margin-top:20px;font-size:10px;line-height:1.6}}
 @media(max-width:420px){.sleep-desk .nd-top{grid-template-columns:1fr}.sleep-desk .nd-clock{font-size:80px}.sleep-desk .nd-weather-panel{border-left:0;padding:0}.sleep-desk .nd-calendar-panel{max-width:280px}.nd-sleep-controls{font-size:14px}.nd-price{font-size:22px}.nd-price-head{display:block}.nd-price-head>small{display:block}}
 @media(prefers-reduced-motion:reduce){.sleep-desk .nd-ticker-track{animation:none!important}.sleep-desk .nd-ticker-window{overflow-x:auto}.sleep-desk .nd-ticker>button{display:none}}
 
@@ -107,6 +107,36 @@ html,body,#root,.dashboard-root{background:#020304!important}
 .source-sidebar{--background:#050705;--surface:#080c09;--surface-raised:#101810;--text:#798571;--secondary:#596652;--border:#1a291c;background:#050705!important;filter:brightness(.75)}
 
 .nd-price-detail{overflow:hidden;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;max-height:2.5em}.nd-refresh-status button{font:inherit;padding:0 .3em;border-color:#1a291c;color:#536b55;background:#070c08}.nd-refresh-status button:disabled{opacity:.7}
+</style>
+
+<style id="night-tv-readability-v1">
+/* Local authored presentation only; reviewed snapshot and Data runtime intact. */
+.sleep-desk{--text:#b3c0ad;--secondary:#97a693}
+.sleep-desk .nd-location,.sleep-desk .nd-date,.sleep-desk .component-title{color:#b0bbaa}
+.sleep-desk .nd-clock{color:#c6c9b5}
+.sleep-desk .nd-clock span{color:#a2b0a1}
+.sleep-desk .nd-weather{color:#c0c7b5}
+.sleep-desk .nd-weather small,.sleep-desk .nd-weather-panel p,.sleep-desk .nd-weather-panel small{color:#a0b2a0}
+.sleep-desk .nd-month-head b,.sleep-desk .nd-days>span{color:#acb6a4}
+.sleep-desk .nd-days .nd-dim{color:#718177}
+.sleep-desk .nd-days .nd-current{color:#d5d4bd;background:#3a463f}
+.sleep-desk .nd-price-head{color:#b0bbaa;font-size:.83em}
+.sleep-desk .nd-price-head>small{color:#9cac9e}
+.sleep-desk .nd-price{color:#c2cbb6;font-weight:500}
+.sleep-desk .nd-price>small{color:#a0b09c;font-size:.38em}
+.sleep-desk .nd-price-detail{color:#a0b49c!important;font-size:.65em!important;max-height:2.5em}
+.sleep-desk .nd-trend-period,.sleep-desk .nd-trend-unavailable{color:#91aa8f!important;font-size:.61em!important}
+.sleep-desk .nd-ticker a{color:#c1c9b5}
+.sleep-desk .nd-ticker small,.sleep-desk .nd-ticker p{color:#9db39a}
+.sleep-desk .nd-footer,.sleep-desk .nd-refresh-status,.sleep-desk .nd-sleep-controls>small{color:#95a992}
+.sleep-desk .nd-refresh-status button,.sleep-desk :is(button,input){color:#c0c8b7}
+.sleep-desk .nd-price-tile[data-freshness="warning"] .nd-price-detail{color:#c5b489!important}
+.sleep-desk .nd-price-tile[data-freshness="unknown"] .nd-price-detail{color:#aeb3a0!important}
+.sleep-desk .nd-price-tile[data-freshness="warning"] .nd-price-head:before{content:"";display:inline-block;width:.47em;height:.47em;border-radius:50%;background:#c5b489}
+.sleep-desk .nd-price-tile[data-freshness="warning"] .nd-price-head>span{margin-right:auto}
+.sleep-desk .nd-price-tile{padding:.25em .2em .3em}
+@media(min-width:1101px) and (max-height:780px){.sleep-desk{padding:1.4vh 2.5vw 1vh;grid-template-rows:17% minmax(0,1fr) 19% 4%;gap:1.2vh}.sleep-desk .nd-body>.nd-panel{padding:.55em .7em}.sleep-desk .nd-price-detail{font-size:.59em!important}.sleep-desk .nd-price-head{font-size:.77em}}
+@media(max-width:800px),(max-width:1100px) and (max-aspect-ratio:4/3){.sleep-desk .nd-price-tile{min-height:150px}.sleep-desk .nd-price-detail{font-size:.70em!important}.sleep-desk .nd-footer{font-size:11px}.sleep-desk .nd-price-grid{height:auto}.sleep-desk .nd-body{height:auto}.sleep-desk .nd-calendar-panel .nd-days>span{font-size:1em}}
 </style>
 </head>
 <body>
@@ -4495,7 +4525,7 @@ function DashboardContent(){
   const first=valid[0],last=valid[valid.length-1],change=first.value!==0?(last.value/first.value-1)*100:null;
   return hs('div',{className:'nd-trend-wrap',children:[h(dataApp.EvidenceChart,{id:'trend-'+r.id,queryId:q,title:r.label+' · '+(meta.currency||r.currency||r.unit),spec:{type:'line',x:'date',y:'value',showCategoryTicks:false,showXAxisLabel:false,showYAxisLabel:false,showLegend:false,startAtZero:false,colors:{value:'#59635d'},valueDecimals:4},rows:series,sourceRows:series,height:plotHeight,showHeading:false,showActions:false,variant:'plain',className:'nd-trend'}),hs('small',{className:'nd-trend-period',children:[(meta.period_start||first.date).slice(0,10)+'–'+(meta.period_end||last.date).slice(0,10),' · ',meta.currency||r.currency||r.unit,change==null?'':' · '+(change>=0?'+':'')+change.toFixed(2)+'%',meta.includes_dividends===false?' · 不含股息':'',sourceStates[q]?.status==='error'?' · 更新失敗':'']})]});
  };
- const quote=r=>hs('article',{className:'nd-price-tile',children:[hs('div',{className:'nd-price-head',children:[h('span',{children:r.label}),r.symbol&&h('small',{children:r.symbol})]}),hs('strong',{className:'nd-price',children:[r.value==null?'—':r.display||new Intl.NumberFormat('en-US',{maximumFractionDigits:4}).format(r.value),h('small',{children:r.unit})]}),h('small',{className:'nd-price-detail',title:(r.detail||r.asof||'報價待核實')+' · 資料：'+(r.quote_timestamp||r.source_quote_time||'未明')+' · 成功擷取：'+(r.fetch_timestamp||'未明'),children:dataFreshness(r,now,sourceStates)+' · '+(r.detail||r.asof||'報價待核實')}),trend(r)]},r.id);
+ const quote=r=>hs('article',{className:'nd-price-tile','data-freshness':/更新失敗|已過期/.test(dataFreshness(r,now,sourceStates))?'warning':r.value==null?'unknown':'snapshot',children:[hs('div',{className:'nd-price-head',children:[h('span',{children:r.label}),r.symbol&&h('small',{children:r.symbol})]}),hs('strong',{className:'nd-price',children:[r.value==null?'—':r.display||new Intl.NumberFormat('en-US',{maximumFractionDigits:4}).format(r.value),h('small',{children:r.unit})]}),h('small',{className:'nd-price-detail',title:(r.detail||r.asof||'報價待核實')+' · 資料：'+(r.quote_timestamp||r.source_quote_time||'未明')+' · 成功擷取：'+(r.fetch_timestamp||'未明'),children:dataFreshness(r,now,sourceStates)+' · '+(r.detail||r.asof||'報價待核實')}),trend(r)]},r.id);
  function navigateKeys(e){if(e.target.tagName==='INPUT'||!['ArrowRight','ArrowLeft','ArrowDown','ArrowUp'].includes(e.key))return;const els=[...e.currentTarget.querySelectorAll('button,a')].filter(v=>v.tabIndex>=0);const i=els.indexOf(document.activeElement);if(i<0)return;e.preventDefault();els[(i+(['ArrowRight','ArrowDown'].includes(e.key)?1:els.length-1))%els.length]?.focus();}
 
  const calendar=card('calendar-month','月曆','calendar',hs(jsxRuntime.Fragment,{children:[hs('div',{className:'nd-month-head',children:[h('button',{'aria-label':'上一個月',onClick:()=>setOffset(v=>v-1),children:'‹'}),h('b',{children:y+'年 '+(m+1)+'月'}),h('button',{'aria-label':'下一個月',onClick:()=>setOffset(v=>v+1),children:'›'}),h('button',{className:'nd-today',onClick:()=>setOffset(0),children:'今天'})]}),hs('div',{className:'nd-days',children:['日一二三四五六'.split('').map(v=>h('span',{className:'nd-weekday',children:v},v)),dates.map(d=>h('span',{className:(d.getUTCMonth()!==m?'nd-dim ':'')+(d.toISOString().slice(0,10)===today?'nd-current':''),children:d.getUTCDate()},d.toISOString()))]})]}),'nd-calendar-panel');
